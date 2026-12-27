@@ -310,8 +310,8 @@ dependencies = [
 
 [[package]]
 name = "database-domain"
-version = "0.6.2"
-source = "git+https://github.com/koshdb/drivers?rev=8c46a0adecee861d50efb14f82a1d0bc1b1739ca#8c46a0adecee861d50efb14f82a1d0bc1b1739ca"
+version = "0.6.4"
+source = "git+https://github.com/koshdb/drivers?rev=4d25dc5c5eaed1c707913eb86e75ddf2237e88f9#4d25dc5c5eaed1c707913eb86e75ddf2237e88f9"
 dependencies = [
  "anyhow",
  "compact_str",
@@ -325,8 +325,8 @@ dependencies = [
 
 [[package]]
 name = "database-drivers"
-version = "0.6.2"
-source = "git+https://github.com/koshdb/drivers?rev=8c46a0adecee861d50efb14f82a1d0bc1b1739ca#8c46a0adecee861d50efb14f82a1d0bc1b1739ca"
+version = "0.6.4"
+source = "git+https://github.com/koshdb/drivers?rev=4d25dc5c5eaed1c707913eb86e75ddf2237e88f9#4d25dc5c5eaed1c707913eb86e75ddf2237e88f9"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -338,16 +338,15 @@ dependencies = [
  "futures",
  "hex",
  "parking_lot",
+ "percent-encoding",
  "rustls",
  "serde",
  "serde_json",
  "tokio",
- "tokio-rustls",
  "tokio-util",
  "tracing",
  "url",
  "uuid",
- "webpki-roots",
 ]
 
 [[package]]
@@ -379,8 +378,8 @@ dependencies = [
 
 [[package]]
 name = "driver-plugin-sdk"
-version = "0.6.2"
-source = "git+https://github.com/koshdb/drivers?rev=8c46a0adecee861d50efb14f82a1d0bc1b1739ca#8c46a0adecee861d50efb14f82a1d0bc1b1739ca"
+version = "0.6.4"
+source = "git+https://github.com/koshdb/drivers?rev=4d25dc5c5eaed1c707913eb86e75ddf2237e88f9#4d25dc5c5eaed1c707913eb86e75ddf2237e88f9"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -763,7 +762,7 @@ dependencies = [
 
 [[package]]
 name = "kosh-driver-mysql"
-version = "0.6.2"
+version = "0.6.4"
 dependencies = [
  "anyhow",
  "async-trait",

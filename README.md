@@ -1,6 +1,6 @@
 # MySQL and MariaDB for Kosh
 
-[Adapter source](src/mysql_mariadb_driver.rs) · [Shared driver SDK](https://github.com/koshdb/drivers/tree/8c46a0adecee861d50efb14f82a1d0bc1b1739ca) · [Registry](https://github.com/koshdb/registry)
+[Adapter source](src/mysql_mariadb_driver.rs) · [Shared driver SDK](https://github.com/koshdb/drivers/tree/4d25dc5c5eaed1c707913eb86e75ddf2237e88f9) · [Registry](https://github.com/koshdb/registry)
 
 This repository builds the MySQL and MariaDB adapter as a Rust library and a standalone executable. A full server pauses new logins for 15 seconds. An account quota pauses only that account.
 

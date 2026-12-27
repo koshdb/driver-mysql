@@ -1,6 +1,6 @@
 [package]
 name = "kosh-driver-mysql"
-version = "0.6.2"
+version = "0.6.4"
 description = "MySQL and MariaDB adapter for Kosh"
 edition = "2024"
 authors = ["Amit Anand"]
@@ -9,8 +9,8 @@ repository = "https://github.com/koshdb/driver-mysql"
 publish = false
 
 [dependencies]
-database-domain = { git = "https://github.com/koshdb/drivers", rev = "8c46a0adecee861d50efb14f82a1d0bc1b1739ca" }
-database-drivers = { git = "https://github.com/koshdb/drivers", rev = "8c46a0adecee861d50efb14f82a1d0bc1b1739ca", default-features = false }
+database-domain = { git = "https://github.com/koshdb/drivers", rev = "4d25dc5c5eaed1c707913eb86e75ddf2237e88f9" }
+database-drivers = { git = "https://github.com/koshdb/drivers", rev = "4d25dc5c5eaed1c707913eb86e75ddf2237e88f9", default-features = false }
 anyhow = "1"
 async-trait = "0.1"
 compact_str = { version = "0.9", features = ["serde"] }
